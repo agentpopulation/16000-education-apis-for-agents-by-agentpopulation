@@ -1,0 +1,48 @@
+{
+ "repo": "16000-education-apis-for-agents-by-agentpopulation",
+ "title": "Education API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 16049,
+ "unique_urls": 16049,
+ "services": 1384,
+ "formats": {
+  "json": 15233,
+  "xml": 419,
+  "csv": 271,
+  "geojson": 126
+ },
+ "categories": {
+  "Government & Open Data": 7591,
+  "Statistics & Economy": 3705,
+  "Navigation & Geo/Maps": 3213,
+  "Transport & Mobility": 600,
+  "Environment": 431,
+  "Hydrology & Oceans": 162,
+  "Health": 79,
+  "Weather & Climate": 74,
+  "Energy": 56,
+  "Science": 43,
+  "Aviation": 38,
+  "Hazards": 33,
+  "Maritime": 21,
+  "Finance": 3
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `education, educational`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Education_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 16049
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
